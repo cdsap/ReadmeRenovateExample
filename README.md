@@ -35,6 +35,6 @@
 
 | Plugins      | Version |
 |--------------|---------|
-| Ktlin-gradle | 14.2.0  |
+| Ktlin-gradle | 15.0.0  |
 | Detekt       | 1.23.8  |
 | Spotless     | 8.12.0  |
